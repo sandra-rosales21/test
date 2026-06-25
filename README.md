@@ -1,2 +1,2 @@
-# test
-Primer repo 
+# Iniciar camara pyrealsense 
+Pasos 
